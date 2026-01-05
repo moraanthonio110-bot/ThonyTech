@@ -1,0 +1,217 @@
+/* -------------------------
+   ESTILOS GENERALES
+------------------------- */
+
+* {
+    box-sizing: border-box;
+}
+
+body {
+    margin: 0;
+    font-family: 'Poppins', Arial, Helvetica, sans-serif;
+    background-color: #f2f2f2;
+    color: #333;
+    min-height: 100vh;
+    display: flex;
+    flex-direction: column;
+}
+/* -------------------------
+   CABECERA
+------------------------- */
+
+header {
+    background-color: #124caf;
+    color: white;
+    text-align: center;
+    padding: 25px;
+}
+
+header h1 {
+    margin: 0;
+    font-weight: 600;
+    font-size: 50px;
+    letter-spacing: 1px;
+    color: cyan;
+}
+
+header p {
+    margin-top: 5px;
+    font-size: 0.9em;
+}
+
+/* -------------------------
+   MENÚ DE NAVEGACIÓN
+------------------------- */
+
+nav {
+    text-align: center; /* centra todos los links */
+    background-color: #0d6efd; /* ejemplo: azul vibrante */
+    padding: 10px 0;
+}
+
+nav ul {
+    list-style: none;
+    margin: 0;
+    padding: 10px;
+    display: flex;
+    justify-content: center;
+}
+
+nav li {
+    margin: 0 15px;
+}
+
+nav a {
+    display: inline-block;
+    margin: 0 15px;
+    color: white;
+    text-decoration: none;
+    font-family: "Poppins", "Segoe UI Emoji", "Apple Color Emoji", "Noto Color Emoji", sans-serif;
+    font-weight: 500;
+}
+
+nav a:hover {
+    color: #ffc107; /* ejemplo: color diferente al pasar el mouse */
+}
+
+/* -------------------------
+   CONTENIDO PRINCIPAL
+------------------------- */
+
+main {
+    max-width: 1000px;
+    margin: auto;
+    padding: 20px;
+    flex: 1;
+}
+
+section {
+    margin-bottom: 40px;
+}
+
+article {
+    margin-bottom: 20px;
+}
+
+/* -------------------------
+   TÍTULOS
+------------------------- */
+
+h2 {
+    color: #0d6efd;
+    border-bottom: 2px solid #1e90ff;
+    padding-bottom: 5px;
+    font-weight: 600;
+}
+
+h3 {
+    color: #1e90ff;
+    font-weight: 500;
+}
+
+/* -------------------------
+   ENLACES Y BOTONES
+------------------------- */
+
+a {
+    color: #1e90ff;
+}
+
+a:hover {
+    text-decoration: underline;
+}
+
+.enlace-destacado {
+    display: inline-block;
+    margin-top: 10px;
+    background-color: #1e90ff;
+    color: white;
+    padding: 8px 15px;
+    border-radius: 4px;
+    text-decoration: none;
+}
+
+.enlace-destacado:hover {
+    background-color: #0a1f44;
+}
+
+/* -------------------------
+   GALERÍA DE IMÁGENES
+------------------------- */
+
+.galeria {
+    display: flex;
+    gap: 15px;
+    flex-wrap: wrap;
+}
+
+.galeria img {
+    width: 30%;
+    border-radius: 5px;
+    border: 1px solid #ccc;
+}
+
+/* -------------------------
+   MULTIMEDIA
+------------------------- */
+
+video, audio {
+    display: block;
+    margin: 15px 0;
+}
+
+/* -------------------------
+   VIDEO DEL TALLER
+------------------------- */
+
+.video-taller {
+    max-width: 100%;
+    width: 600px;
+    margin: 20px auto;
+    border-radius: 12px;
+    box-shadow: 0 6px 15px rgba(0, 0, 0, 0.25);
+}
+
+/* -------------------------
+   FORMULARIOS
+------------------------- */
+
+form {
+    max-width: 400px;
+}
+
+label {
+    display: block;
+    margin-top: 10px;
+}
+
+input, textarea {
+    width: 100%;
+    padding: 7px;
+    margin-top: 5px;
+}
+
+button {
+    margin-top: 15px;
+    padding: 10px;
+    background-color: #2ecc71;
+    color: white;
+    border: none;
+    cursor: pointer;
+}
+
+button:hover {
+    background-color: #27ae60;
+}
+
+/* -------------------------
+   PIE DE PÁGINA
+------------------------- */
+
+footer {
+    background-color: #111;
+    color: white;
+    text-align: center;
+    padding: 15px;
+    font-size: 0.8em;
+}
